@@ -1,0 +1,1 @@
+Lo que me ha costado configurarlo x dios!
